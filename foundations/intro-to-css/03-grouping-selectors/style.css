@@ -1,0 +1,20 @@
+
+/* Mistake: Misunterstood, group selectors means using multiple selectors with one set of rules */
+/* button {
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+} */
+
+.blue, .purple {
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.purple {
+    background-color: purple;
+    color: white;
+}
+
+.blue {
+    background-color: lightblue;
+}

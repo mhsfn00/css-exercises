@@ -1,0 +1,19 @@
+.pink_background {
+    background-color: rgb(235, 158, 235);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#second_element {
+    color: rgb(33, 118, 187);
+    font-size: 36px;
+}
+
+#fourth_element {
+    background-color: rgb(112, 214, 143);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.bigger {
+    font-size: 24px;
+}
